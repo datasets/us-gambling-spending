@@ -1,0 +1,1059 @@
+year,line,category,parent_line,series_code,million_usd
+1929,1,Personal consumption expenditures,,DPCERC,77382
+1929,209,Recreation services,,DRCARC,1582
+1929,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,1314
+1929,226,Gambling,209,DGAMRC,36
+1930,1,Personal consumption expenditures,,DPCERC,70136
+1930,209,Recreation services,,DRCARC,1528
+1930,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,1287
+1930,226,Gambling,209,DGAMRC,35
+1931,1,Personal consumption expenditures,,DPCERC,60672
+1931,209,Recreation services,,DRCARC,1420
+1931,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,1209
+1931,226,Gambling,209,DGAMRC,30
+1932,1,Personal consumption expenditures,,DPCERC,48714
+1932,209,Recreation services,,DRCARC,1100
+1932,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,922
+1932,226,Gambling,209,DGAMRC,22
+1933,1,Personal consumption expenditures,,DPCERC,45945
+1933,209,Recreation services,,DRCARC,994
+1933,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,836
+1933,226,Gambling,209,DGAMRC,22
+1934,1,Personal consumption expenditures,,DPCERC,51461
+1934,209,Recreation services,,DRCARC,1099
+1934,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,905
+1934,226,Gambling,209,DGAMRC,37
+1935,1,Personal consumption expenditures,,DPCERC,55932
+1935,209,Recreation services,,DRCARC,1185
+1935,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,966
+1935,226,Gambling,209,DGAMRC,45
+1936,1,Personal consumption expenditures,,DPCERC,62188
+1936,209,Recreation services,,DRCARC,1337
+1936,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,1086
+1936,226,Gambling,209,DGAMRC,51
+1937,1,Personal consumption expenditures,,DPCERC,66839
+1937,209,Recreation services,,DRCARC,1481
+1937,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,1189
+1937,226,Gambling,209,DGAMRC,64
+1938,1,Personal consumption expenditures,,DPCERC,64272
+1938,209,Recreation services,,DRCARC,1428
+1938,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,1150
+1938,226,Gambling,209,DGAMRC,66
+1939,1,Personal consumption expenditures,,DPCERC,67209
+1939,209,Recreation services,,DRCARC,1460
+1939,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,1172
+1939,226,Gambling,209,DGAMRC,66
+1940,1,Personal consumption expenditures,,DPCERC,71288
+1940,209,Recreation services,,DRCARC,1588
+1940,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,1274
+1940,226,Gambling,209,DGAMRC,82
+1941,1,Personal consumption expenditures,,DPCERC,81072
+1941,209,Recreation services,,DRCARC,1743
+1941,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,1388
+1941,226,Gambling,209,DGAMRC,94
+1942,1,Personal consumption expenditures,,DPCERC,89002
+1942,209,Recreation services,,DRCARC,1996
+1942,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,1613
+1942,226,Gambling,209,DGAMRC,98
+1943,1,Personal consumption expenditures,,DPCERC,99903
+1943,209,Recreation services,,DRCARC,2312
+1943,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,1881
+1943,226,Gambling,209,DGAMRC,108
+1944,1,Personal consumption expenditures,,DPCERC,108648
+1944,209,Recreation services,,DRCARC,2559
+1944,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,2032
+1944,226,Gambling,209,DGAMRC,164
+1945,1,Personal consumption expenditures,,DPCERC,119977
+1945,209,Recreation services,,DRCARC,2847
+1945,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,2249
+1945,226,Gambling,209,DGAMRC,192
+1946,1,Personal consumption expenditures,,DPCERC,144198
+1946,209,Recreation services,,DRCARC,3502
+1946,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,2735
+1946,226,Gambling,209,DGAMRC,293
+1947,1,Personal consumption expenditures,,DPCERC,161852
+1947,209,Recreation services,,DRCARC,3574
+1947,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,2729
+1947,226,Gambling,209,DGAMRC,310
+1948,1,Personal consumption expenditures,,DPCERC,174878
+1948,209,Recreation services,,DRCARC,3593
+1948,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,2692
+1948,226,Gambling,209,DGAMRC,315
+1949,1,Personal consumption expenditures,,DPCERC,178333
+1949,209,Recreation services,,DRCARC,3576
+1949,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,2660
+1949,226,Gambling,209,DGAMRC,305
+1950,1,Personal consumption expenditures,,DPCERC,192044
+1950,209,Recreation services,,DRCARC,3612
+1950,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,2601
+1950,226,Gambling,209,DGAMRC,300
+1951,1,Personal consumption expenditures,,DPCERC,208339
+1951,209,Recreation services,,DRCARC,3775
+1951,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,2628
+1951,226,Gambling,209,DGAMRC,320
+1952,1,Personal consumption expenditures,,DPCERC,219320
+1952,209,Recreation services,,DRCARC,3978
+1952,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,2661
+1952,226,Gambling,209,DGAMRC,395
+1953,1,Personal consumption expenditures,,DPCERC,232740
+1953,209,Recreation services,,DRCARC,4208
+1953,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,2722
+1953,226,Gambling,209,DGAMRC,445
+1954,1,Personal consumption expenditures,,DPCERC,239608
+1954,209,Recreation services,,DRCARC,4480
+1954,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,2886
+1954,226,Gambling,209,DGAMRC,444
+1955,1,Personal consumption expenditures,,DPCERC,258288
+1955,209,Recreation services,,DRCARC,4843
+1955,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,3121
+1955,226,Gambling,209,DGAMRC,465
+1956,1,Personal consumption expenditures,,DPCERC,271128
+1956,209,Recreation services,,DRCARC,5229
+1956,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,3337
+1956,226,Gambling,209,DGAMRC,508
+1957,1,Personal consumption expenditures,,DPCERC,286296
+1957,209,Recreation services,,DRCARC,5243
+1957,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,3190
+1957,226,Gambling,209,DGAMRC,543
+1958,1,Personal consumption expenditures,,DPCERC,295606
+1958,209,Recreation services,,DRCARC,5397
+1958,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,3199
+1958,226,Gambling,209,DGAMRC,575
+1959,1,Personal consumption expenditures,,DPCERC,317130
+1959,209,Recreation services,,DRCARC,5921
+1959,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,3476
+1959,211,Membership clubs and participant sports centers,210,DMDFRC,990
+1959,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,795
+1959,213,Admissions to specified spectator amusements,210,DADMRC,1631
+1959,214,Motion picture theaters,213,DMOVRC,1043
+1959,215,"Live entertainment, excluding sports",213,DLIGRC,277
+1959,216,Spectator sports,213,DSPERC,311
+1959,217,Museums and libraries,210,DMUSRC,60
+1959,226,Gambling,209,DGAMRC,643
+1959,227,Casino gambling,226,DCASRC,139
+1959,228,Lotteries,226,DLOTRC,1
+1959,229,Pari-mutuel net receipts,226,DPARRC,503
+1960,1,Personal consumption expenditures,,DPCERC,331180
+1960,209,Recreation services,,DRCARC,6480
+1960,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,3799
+1960,211,Membership clubs and participant sports centers,210,DMDFRC,1131
+1960,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,892
+1960,213,Admissions to specified spectator amusements,210,DADMRC,1707
+1960,214,Motion picture theaters,213,DMOVRC,1045
+1960,215,"Live entertainment, excluding sports",213,DLIGRC,298
+1960,216,Spectator sports,213,DSPERC,364
+1960,217,Museums and libraries,210,DMUSRC,69
+1960,226,Gambling,209,DGAMRC,700
+1960,227,Casino gambling,226,DCASRC,160
+1960,228,Lotteries,226,DLOTRC,1
+1960,229,Pari-mutuel net receipts,226,DPARRC,539
+1961,1,Personal consumption expenditures,,DPCERC,341475
+1961,209,Recreation services,,DRCARC,6945
+1961,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,4073
+1961,211,Membership clubs and participant sports centers,210,DMDFRC,1262
+1961,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,991
+1961,213,Admissions to specified spectator amusements,210,DADMRC,1741
+1961,214,Motion picture theaters,213,DMOVRC,1044
+1961,215,"Live entertainment, excluding sports",213,DLIGRC,285
+1961,216,Spectator sports,213,DSPERC,412
+1961,217,Museums and libraries,210,DMUSRC,79
+1961,226,Gambling,209,DGAMRC,750
+1961,227,Casino gambling,226,DCASRC,180
+1961,228,Lotteries,226,DLOTRC,1
+1961,229,Pari-mutuel net receipts,226,DPARRC,569
+1962,1,Personal consumption expenditures,,DPCERC,362557
+1962,209,Recreation services,,DRCARC,7455
+1962,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,4333
+1962,211,Membership clubs and participant sports centers,210,DMDFRC,1343
+1962,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,1096
+1962,213,Admissions to specified spectator amusements,210,DADMRC,1806
+1962,214,Motion picture theaters,213,DMOVRC,1033
+1962,215,"Live entertainment, excluding sports",213,DLIGRC,304
+1962,216,Spectator sports,213,DSPERC,469
+1962,217,Museums and libraries,210,DMUSRC,88
+1962,226,Gambling,209,DGAMRC,858
+1962,227,Casino gambling,226,DCASRC,207
+1962,228,Lotteries,226,DLOTRC,1
+1962,229,Pari-mutuel net receipts,226,DPARRC,650
+1963,1,Personal consumption expenditures,,DPCERC,382035
+1963,209,Recreation services,,DRCARC,7926
+1963,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,4566
+1963,211,Membership clubs and participant sports centers,210,DMDFRC,1402
+1963,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,1203
+1963,213,Admissions to specified spectator amusements,210,DADMRC,1865
+1963,214,Motion picture theaters,213,DMOVRC,1029
+1963,215,"Live entertainment, excluding sports",213,DLIGRC,309
+1963,216,Spectator sports,213,DSPERC,527
+1963,217,Museums and libraries,210,DMUSRC,96
+1963,226,Gambling,209,DGAMRC,930
+1963,227,Casino gambling,226,DCASRC,235
+1963,228,Lotteries,226,DLOTRC,1
+1963,229,Pari-mutuel net receipts,226,DPARRC,694
+1964,1,Personal consumption expenditures,,DPCERC,410632
+1964,209,Recreation services,,DRCARC,8479
+1964,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,4807
+1964,211,Membership clubs and participant sports centers,210,DMDFRC,1432
+1964,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,1310
+1964,213,Admissions to specified spectator amusements,210,DADMRC,1959
+1964,214,Motion picture theaters,213,DMOVRC,1038
+1964,215,"Live entertainment, excluding sports",213,DLIGRC,334
+1964,216,Spectator sports,213,DSPERC,587
+1964,217,Museums and libraries,210,DMUSRC,107
+1964,226,Gambling,209,DGAMRC,1045
+1964,227,Casino gambling,226,DCASRC,272
+1964,228,Lotteries,226,DLOTRC,4
+1964,229,Pari-mutuel net receipts,226,DPARRC,769
+1965,1,Personal consumption expenditures,,DPCERC,442973
+1965,209,Recreation services,,DRCARC,8975
+1965,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,5048
+1965,211,Membership clubs and participant sports centers,210,DMDFRC,1439
+1965,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,1336
+1965,213,Admissions to specified spectator amusements,210,DADMRC,2162
+1965,214,Motion picture theaters,213,DMOVRC,1163
+1965,215,"Live entertainment, excluding sports",213,DLIGRC,339
+1965,216,Spectator sports,213,DSPERC,660
+1965,217,Museums and libraries,210,DMUSRC,111
+1965,226,Gambling,209,DGAMRC,1102
+1965,227,Casino gambling,226,DCASRC,284
+1965,228,Lotteries,226,DLOTRC,3
+1965,229,Pari-mutuel net receipts,226,DPARRC,814
+1966,1,Personal consumption expenditures,,DPCERC,479919
+1966,209,Recreation services,,DRCARC,9767
+1966,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,5442
+1966,211,Membership clubs and participant sports centers,210,DMDFRC,1494
+1966,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,1482
+1966,213,Admissions to specified spectator amusements,210,DADMRC,2343
+1966,214,Motion picture theaters,213,DMOVRC,1219
+1966,215,"Live entertainment, excluding sports",213,DLIGRC,380
+1966,216,Spectator sports,213,DSPERC,744
+1966,217,Museums and libraries,210,DMUSRC,124
+1966,226,Gambling,209,DGAMRC,1176
+1966,227,Casino gambling,226,DCASRC,326
+1966,228,Lotteries,226,DLOTRC,2
+1966,229,Pari-mutuel net receipts,226,DPARRC,848
+1967,1,Personal consumption expenditures,,DPCERC,506685
+1967,209,Recreation services,,DRCARC,10451
+1967,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,5711
+1967,211,Membership clubs and participant sports centers,210,DMDFRC,1546
+1967,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,1605
+1967,213,Admissions to specified spectator amusements,210,DADMRC,2425
+1967,214,Motion picture theaters,213,DMOVRC,1227
+1967,215,"Live entertainment, excluding sports",213,DLIGRC,418
+1967,216,Spectator sports,213,DSPERC,780
+1967,217,Museums and libraries,210,DMUSRC,135
+1967,226,Gambling,209,DGAMRC,1268
+1967,227,Casino gambling,226,DCASRC,368
+1967,228,Lotteries,226,DLOTRC,19
+1967,229,Pari-mutuel net receipts,226,DPARRC,881
+1968,1,Personal consumption expenditures,,DPCERC,556852
+1968,209,Recreation services,,DRCARC,11703
+1968,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,6347
+1968,211,Membership clubs and participant sports centers,210,DMDFRC,1576
+1968,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,1836
+1968,213,Admissions to specified spectator amusements,210,DADMRC,2779
+1968,214,Motion picture theaters,213,DMOVRC,1400
+1968,215,"Live entertainment, excluding sports",213,DLIGRC,420
+1968,216,Spectator sports,213,DSPERC,959
+1968,217,Museums and libraries,210,DMUSRC,155
+1968,226,Gambling,209,DGAMRC,1379
+1968,227,Casino gambling,226,DCASRC,396
+1968,228,Lotteries,226,DLOTRC,36
+1968,229,Pari-mutuel net receipts,226,DPARRC,947
+1969,1,Personal consumption expenditures,,DPCERC,603639
+1969,209,Recreation services,,DRCARC,12925
+1969,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,6926
+1969,211,Membership clubs and participant sports centers,210,DMDFRC,1585
+1969,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,2163
+1969,213,Admissions to specified spectator amusements,210,DADMRC,2993
+1969,214,Motion picture theaters,213,DMOVRC,1507
+1969,215,"Live entertainment, excluding sports",213,DLIGRC,433
+1969,216,Spectator sports,213,DSPERC,1053
+1969,217,Museums and libraries,210,DMUSRC,185
+1969,226,Gambling,209,DGAMRC,1518
+1969,227,Casino gambling,226,DCASRC,448
+1969,228,Lotteries,226,DLOTRC,35
+1969,229,Pari-mutuel net receipts,226,DPARRC,1035
+1970,1,Personal consumption expenditures,,DPCERC,646724
+1970,209,Recreation services,,DRCARC,14002
+1970,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,7576
+1970,211,Membership clubs and participant sports centers,210,DMDFRC,1609
+1970,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,2529
+1970,213,Admissions to specified spectator amusements,210,DADMRC,3219
+1970,214,Motion picture theaters,213,DMOVRC,1629
+1970,215,"Live entertainment, excluding sports",213,DLIGRC,454
+1970,216,Spectator sports,213,DSPERC,1136
+1970,217,Museums and libraries,210,DMUSRC,218
+1970,226,Gambling,209,DGAMRC,1667
+1970,227,Casino gambling,226,DCASRC,510
+1970,228,Lotteries,226,DLOTRC,61
+1970,229,Pari-mutuel net receipts,226,DPARRC,1096
+1971,1,Personal consumption expenditures,,DPCERC,699937
+1971,209,Recreation services,,DRCARC,15118
+1971,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,8091
+1971,211,Membership clubs and participant sports centers,210,DMDFRC,1610
+1971,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,2828
+1971,213,Admissions to specified spectator amusements,210,DADMRC,3409
+1971,214,Motion picture theaters,213,DMOVRC,1733
+1971,215,"Live entertainment, excluding sports",213,DLIGRC,454
+1971,216,Spectator sports,213,DSPERC,1222
+1971,217,Museums and libraries,210,DMUSRC,244
+1971,226,Gambling,209,DGAMRC,1869
+1971,227,Casino gambling,226,DCASRC,570
+1971,228,Lotteries,226,DLOTRC,104
+1971,229,Pari-mutuel net receipts,226,DPARRC,1195
+1972,1,Personal consumption expenditures,,DPCERC,768153
+1972,209,Recreation services,,DRCARC,16329
+1972,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,8628
+1972,211,Membership clubs and participant sports centers,210,DMDFRC,1676
+1972,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,3248
+1972,213,Admissions to specified spectator amusements,210,DADMRC,3431
+1972,214,Motion picture theaters,213,DMOVRC,1744
+1972,215,"Live entertainment, excluding sports",213,DLIGRC,489
+1972,216,Spectator sports,213,DSPERC,1198
+1972,217,Museums and libraries,210,DMUSRC,273
+1972,226,Gambling,209,DGAMRC,2177
+1972,227,Casino gambling,226,DCASRC,691
+1972,228,Lotteries,226,DLOTRC,223
+1972,229,Pari-mutuel net receipts,226,DPARRC,1263
+1973,1,Personal consumption expenditures,,DPCERC,849575
+1973,209,Recreation services,,DRCARC,18348
+1973,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,9364
+1973,211,Membership clubs and participant sports centers,210,DMDFRC,1901
+1973,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,3763
+1973,213,Admissions to specified spectator amusements,210,DADMRC,3387
+1973,214,Motion picture theaters,213,DMOVRC,1647
+1973,215,"Live entertainment, excluding sports",213,DLIGRC,533
+1973,216,Spectator sports,213,DSPERC,1207
+1973,217,Museums and libraries,210,DMUSRC,313
+1973,226,Gambling,209,DGAMRC,2654
+1973,227,Casino gambling,226,DCASRC,854
+1973,228,Lotteries,226,DLOTRC,351
+1973,229,Pari-mutuel net receipts,226,DPARRC,1449
+1974,1,Personal consumption expenditures,,DPCERC,930161
+1974,209,Recreation services,,DRCARC,20948
+1974,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,10775
+1974,211,Membership clubs and participant sports centers,210,DMDFRC,2228
+1974,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,4295
+1974,213,Admissions to specified spectator amusements,210,DADMRC,3868
+1974,214,Motion picture theaters,213,DMOVRC,2022
+1974,215,"Live entertainment, excluding sports",213,DLIGRC,597
+1974,216,Spectator sports,213,DSPERC,1249
+1974,217,Museums and libraries,210,DMUSRC,384
+1974,226,Gambling,209,DGAMRC,3037
+1974,227,Casino gambling,226,DCASRC,1050
+1974,228,Lotteries,226,DLOTRC,428
+1974,229,Pari-mutuel net receipts,226,DPARRC,1559
+1975,1,Personal consumption expenditures,,DPCERC,1030547
+1975,209,Recreation services,,DRCARC,23653
+1975,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,12105
+1975,211,Membership clubs and participant sports centers,210,DMDFRC,2640
+1975,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,4840
+1975,213,Admissions to specified spectator amusements,210,DADMRC,4198
+1975,214,Motion picture theaters,213,DMOVRC,2197
+1975,215,"Live entertainment, excluding sports",213,DLIGRC,668
+1975,216,Spectator sports,213,DSPERC,1333
+1975,217,Museums and libraries,210,DMUSRC,428
+1975,226,Gambling,209,DGAMRC,3447
+1975,227,Casino gambling,226,DCASRC,1254
+1975,228,Lotteries,226,DLOTRC,531
+1975,229,Pari-mutuel net receipts,226,DPARRC,1662
+1976,1,Personal consumption expenditures,,DPCERC,1147666
+1976,209,Recreation services,,DRCARC,26535
+1976,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,13211
+1976,211,Membership clubs and participant sports centers,210,DMDFRC,3080
+1976,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,5349
+1976,213,Admissions to specified spectator amusements,210,DADMRC,4297
+1976,214,Motion picture theaters,213,DMOVRC,2074
+1976,215,"Live entertainment, excluding sports",213,DLIGRC,800
+1976,216,Spectator sports,213,DSPERC,1423
+1976,217,Museums and libraries,210,DMUSRC,485
+1976,226,Gambling,209,DGAMRC,3930
+1976,227,Casino gambling,226,DCASRC,1494
+1976,228,Lotteries,226,DLOTRC,634
+1976,229,Pari-mutuel net receipts,226,DPARRC,1802
+1977,1,Personal consumption expenditures,,DPCERC,1273975
+1977,209,Recreation services,,DRCARC,29562
+1977,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,14962
+1977,211,Membership clubs and participant sports centers,210,DMDFRC,3528
+1977,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,6009
+1977,213,Admissions to specified spectator amusements,210,DADMRC,4868
+1977,214,Motion picture theaters,213,DMOVRC,2368
+1977,215,"Live entertainment, excluding sports",213,DLIGRC,918
+1977,216,Spectator sports,213,DSPERC,1582
+1977,217,Museums and libraries,210,DMUSRC,556
+1977,226,Gambling,209,DGAMRC,4411
+1977,227,Casino gambling,226,DCASRC,1725
+1977,228,Lotteries,226,DLOTRC,803
+1977,229,Pari-mutuel net receipts,226,DPARRC,1883
+1978,1,Personal consumption expenditures,,DPCERC,1422252
+1978,209,Recreation services,,DRCARC,32850
+1978,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,16623
+1978,211,Membership clubs and participant sports centers,210,DMDFRC,3718
+1978,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,6551
+1978,213,Admissions to specified spectator amusements,210,DADMRC,5720
+1978,214,Motion picture theaters,213,DMOVRC,2752
+1978,215,"Live entertainment, excluding sports",213,DLIGRC,1126
+1978,216,Spectator sports,213,DSPERC,1842
+1978,217,Museums and libraries,210,DMUSRC,634
+1978,226,Gambling,209,DGAMRC,5182
+1978,227,Casino gambling,226,DCASRC,2227
+1978,228,Lotteries,226,DLOTRC,967
+1978,229,Pari-mutuel net receipts,226,DPARRC,1988
+1979,1,Personal consumption expenditures,,DPCERC,1585420
+1979,209,Recreation services,,DRCARC,36725
+1979,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,18283
+1979,211,Membership clubs and participant sports centers,210,DMDFRC,4049
+1979,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,7334
+1979,213,Admissions to specified spectator amusements,210,DADMRC,6189
+1979,214,Motion picture theaters,213,DMOVRC,2823
+1979,215,"Live entertainment, excluding sports",213,DLIGRC,1296
+1979,216,Spectator sports,213,DSPERC,2070
+1979,217,Museums and libraries,210,DMUSRC,710
+1979,226,Gambling,209,DGAMRC,5865
+1979,227,Casino gambling,226,DCASRC,2640
+1979,228,Lotteries,226,DLOTRC,1104
+1979,229,Pari-mutuel net receipts,226,DPARRC,2121
+1980,1,Personal consumption expenditures,,DPCERC,1750667
+1980,209,Recreation services,,DRCARC,40837
+1980,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,20149
+1980,211,Membership clubs and participant sports centers,210,DMDFRC,4457
+1980,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,8493
+1980,213,Admissions to specified spectator amusements,210,DADMRC,6390
+1980,214,Motion picture theaters,213,DMOVRC,2578
+1980,215,"Live entertainment, excluding sports",213,DLIGRC,1520
+1980,216,Spectator sports,213,DSPERC,2292
+1980,217,Museums and libraries,210,DMUSRC,809
+1980,226,Gambling,209,DGAMRC,6702
+1980,227,Casino gambling,226,DCASRC,3171
+1980,228,Lotteries,226,DLOTRC,1240
+1980,229,Pari-mutuel net receipts,226,DPARRC,2291
+1981,1,Personal consumption expenditures,,DPCERC,1933951
+1981,209,Recreation services,,DRCARC,47126
+1981,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,22611
+1981,211,Membership clubs and participant sports centers,210,DMDFRC,4905
+1981,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,9949
+1981,213,Admissions to specified spectator amusements,210,DADMRC,6828
+1981,214,Motion picture theaters,213,DMOVRC,2721
+1981,215,"Live entertainment, excluding sports",213,DLIGRC,1746
+1981,216,Spectator sports,213,DSPERC,2361
+1981,217,Museums and libraries,210,DMUSRC,929
+1981,226,Gambling,209,DGAMRC,8427
+1981,227,Casino gambling,226,DCASRC,4454
+1981,228,Lotteries,226,DLOTRC,1465
+1981,229,Pari-mutuel net receipts,226,DPARRC,2508
+1982,1,Personal consumption expenditures,,DPCERC,2071256
+1982,209,Recreation services,,DRCARC,52475
+1982,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,24642
+1982,211,Membership clubs and participant sports centers,210,DMDFRC,5461
+1982,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,10549
+1982,213,Admissions to specified spectator amusements,210,DADMRC,7654
+1982,214,Motion picture theaters,213,DMOVRC,3134
+1982,215,"Live entertainment, excluding sports",213,DLIGRC,1828
+1982,216,Spectator sports,213,DSPERC,2692
+1982,217,Museums and libraries,210,DMUSRC,977
+1982,226,Gambling,209,DGAMRC,9678
+1982,227,Casino gambling,226,DCASRC,5124
+1982,228,Lotteries,226,DLOTRC,1964
+1982,229,Pari-mutuel net receipts,226,DPARRC,2590
+1983,1,Personal consumption expenditures,,DPCERC,2281605
+1983,209,Recreation services,,DRCARC,59429
+1983,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,27214
+1983,211,Membership clubs and participant sports centers,210,DMDFRC,6351
+1983,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,11471
+1983,213,Admissions to specified spectator amusements,210,DADMRC,8343
+1983,214,Motion picture theaters,213,DMOVRC,3188
+1983,215,"Live entertainment, excluding sports",213,DLIGRC,2093
+1983,216,Spectator sports,213,DSPERC,3062
+1983,217,Museums and libraries,210,DMUSRC,1049
+1983,226,Gambling,209,DGAMRC,11053
+1983,227,Casino gambling,226,DCASRC,5766
+1983,228,Lotteries,226,DLOTRC,2648
+1983,229,Pari-mutuel net receipts,226,DPARRC,2639
+1984,1,Personal consumption expenditures,,DPCERC,2492340
+1984,209,Recreation services,,DRCARC,66117
+1984,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,29383
+1984,211,Membership clubs and participant sports centers,210,DMDFRC,7154
+1984,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,11806
+1984,213,Admissions to specified spectator amusements,210,DADMRC,9300
+1984,214,Motion picture theaters,213,DMOVRC,3421
+1984,215,"Live entertainment, excluding sports",213,DLIGRC,2407
+1984,216,Spectator sports,213,DSPERC,3472
+1984,217,Museums and libraries,210,DMUSRC,1123
+1984,226,Gambling,209,DGAMRC,12564
+1984,227,Casino gambling,226,DCASRC,6268
+1984,228,Lotteries,226,DLOTRC,3462
+1984,229,Pari-mutuel net receipts,226,DPARRC,2834
+1985,1,Personal consumption expenditures,,DPCERC,2712830
+1985,209,Recreation services,,DRCARC,73958
+1985,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,31994
+1985,211,Membership clubs and participant sports centers,210,DMDFRC,8648
+1985,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,12844
+1985,213,Admissions to specified spectator amusements,210,DADMRC,9261
+1985,214,Motion picture theaters,213,DMOVRC,3244
+1985,215,"Live entertainment, excluding sports",213,DLIGRC,2738
+1985,216,Spectator sports,213,DSPERC,3279
+1985,217,Museums and libraries,210,DMUSRC,1241
+1985,226,Gambling,209,DGAMRC,14253
+1985,227,Casino gambling,226,DCASRC,6801
+1985,228,Lotteries,226,DLOTRC,4608
+1985,229,Pari-mutuel net receipts,226,DPARRC,2844
+1986,1,Personal consumption expenditures,,DPCERC,2886278
+1986,209,Recreation services,,DRCARC,80370
+1986,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,33922
+1986,211,Membership clubs and participant sports centers,210,DMDFRC,9873
+1986,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,12764
+1986,213,Admissions to specified spectator amusements,210,DADMRC,9967
+1986,214,Motion picture theaters,213,DMOVRC,3338
+1986,215,"Live entertainment, excluding sports",213,DLIGRC,3346
+1986,216,Spectator sports,213,DSPERC,3283
+1986,217,Museums and libraries,210,DMUSRC,1317
+1986,226,Gambling,209,DGAMRC,15516
+1986,227,Casino gambling,226,DCASRC,7186
+1986,228,Lotteries,226,DLOTRC,5403
+1986,229,Pari-mutuel net receipts,226,DPARRC,2927
+1987,1,Personal consumption expenditures,,DPCERC,3076279
+1987,209,Recreation services,,DRCARC,87277
+1987,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,35800
+1987,211,Membership clubs and participant sports centers,210,DMDFRC,11002
+1987,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,13118
+1987,213,Admissions to specified spectator amusements,210,DADMRC,10278
+1987,214,Motion picture theaters,213,DMOVRC,3443
+1987,215,"Live entertainment, excluding sports",213,DLIGRC,3470
+1987,216,Spectator sports,213,DSPERC,3365
+1987,217,Museums and libraries,210,DMUSRC,1401
+1987,226,Gambling,209,DGAMRC,16938
+1987,227,Casino gambling,226,DCASRC,7931
+1987,228,Lotteries,226,DLOTRC,6007
+1987,229,Pari-mutuel net receipts,226,DPARRC,3000
+1988,1,Personal consumption expenditures,,DPCERC,3330012
+1988,209,Recreation services,,DRCARC,99234
+1988,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,40017
+1988,211,Membership clubs and participant sports centers,210,DMDFRC,12142
+1988,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,14934
+1988,213,Admissions to specified spectator amusements,210,DADMRC,11392
+1988,214,Motion picture theaters,213,DMOVRC,3884
+1988,215,"Live entertainment, excluding sports",213,DLIGRC,3770
+1988,216,Spectator sports,213,DSPERC,3738
+1988,217,Museums and libraries,210,DMUSRC,1548
+1988,226,Gambling,209,DGAMRC,19686
+1988,227,Casino gambling,226,DCASRC,8988
+1988,228,Lotteries,226,DLOTRC,7274
+1988,229,Pari-mutuel net receipts,226,DPARRC,3424
+1989,1,Personal consumption expenditures,,DPCERC,3576758
+1989,209,Recreation services,,DRCARC,110665
+1989,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,45306
+1989,211,Membership clubs and participant sports centers,210,DMDFRC,13385
+1989,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,17314
+1989,213,Admissions to specified spectator amusements,210,DADMRC,12875
+1989,214,Motion picture theaters,213,DMOVRC,4572
+1989,215,"Live entertainment, excluding sports",213,DLIGRC,3799
+1989,216,Spectator sports,213,DSPERC,4504
+1989,217,Museums and libraries,210,DMUSRC,1731
+1989,226,Gambling,209,DGAMRC,21255
+1989,227,Casino gambling,226,DCASRC,9587
+1989,228,Lotteries,226,DLOTRC,8323
+1989,229,Pari-mutuel net receipts,226,DPARRC,3345
+1990,1,Personal consumption expenditures,,DPCERC,3808994
+1990,209,Recreation services,,DRCARC,121767
+1990,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,49734
+1990,211,Membership clubs and participant sports centers,210,DMDFRC,14289
+1990,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,19192
+1990,213,Admissions to specified spectator amusements,210,DADMRC,14402
+1990,214,Motion picture theaters,213,DMOVRC,5136
+1990,215,"Live entertainment, excluding sports",213,DLIGRC,4458
+1990,216,Spectator sports,213,DSPERC,4808
+1990,217,Museums and libraries,210,DMUSRC,1850
+1990,226,Gambling,209,DGAMRC,23660
+1990,227,Casino gambling,226,DCASRC,11461
+1990,228,Lotteries,226,DLOTRC,8722
+1990,229,Pari-mutuel net receipts,226,DPARRC,3477
+1991,1,Personal consumption expenditures,,DPCERC,3943449
+1991,209,Recreation services,,DRCARC,127182
+1991,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,52107
+1991,211,Membership clubs and participant sports centers,210,DMDFRC,14973
+1991,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,20047
+1991,213,Admissions to specified spectator amusements,210,DADMRC,15180
+1991,214,Motion picture theaters,213,DMOVRC,5231
+1991,215,"Live entertainment, excluding sports",213,DLIGRC,4656
+1991,216,Spectator sports,213,DSPERC,5293
+1991,217,Museums and libraries,210,DMUSRC,1906
+1991,226,Gambling,209,DGAMRC,24664
+1991,227,Casino gambling,226,DCASRC,12310
+1991,228,Lotteries,226,DLOTRC,8943
+1991,229,Pari-mutuel net receipts,226,DPARRC,3411
+1992,1,Personal consumption expenditures,,DPCERC,4197559
+1992,209,Recreation services,,DRCARC,139800
+1992,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,57426
+1992,211,Membership clubs and participant sports centers,210,DMDFRC,16282
+1992,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,23332
+1992,213,Admissions to specified spectator amusements,210,DADMRC,15739
+1992,214,Motion picture theaters,213,DMOVRC,4939
+1992,215,"Live entertainment, excluding sports",213,DLIGRC,5167
+1992,216,Spectator sports,213,DSPERC,5633
+1992,217,Museums and libraries,210,DMUSRC,2072
+1992,226,Gambling,209,DGAMRC,28080
+1992,227,Casino gambling,226,DCASRC,14931
+1992,228,Lotteries,226,DLOTRC,9783
+1992,229,Pari-mutuel net receipts,226,DPARRC,3366
+1993,1,Personal consumption expenditures,,DPCERC,4451984
+1993,209,Recreation services,,DRCARC,153375
+1993,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,61232
+1993,211,Membership clubs and participant sports centers,210,DMDFRC,16840
+1993,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,24597
+1993,213,Admissions to specified spectator amusements,210,DADMRC,17514
+1993,214,Motion picture theaters,213,DMOVRC,5056
+1993,215,"Live entertainment, excluding sports",213,DLIGRC,6102
+1993,216,Spectator sports,213,DSPERC,6357
+1993,217,Museums and libraries,210,DMUSRC,2281
+1993,226,Gambling,209,DGAMRC,33277
+1993,227,Casino gambling,226,DCASRC,19095
+1993,228,Lotteries,226,DLOTRC,10833
+1993,229,Pari-mutuel net receipts,226,DPARRC,3350
+1994,1,Personal consumption expenditures,,DPCERC,4720965
+1994,209,Recreation services,,DRCARC,164660
+1994,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,64206
+1994,211,Membership clubs and participant sports centers,210,DMDFRC,17474
+1994,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,25729
+1994,213,Admissions to specified spectator amusements,210,DADMRC,18628
+1994,214,Motion picture theaters,213,DMOVRC,5308
+1994,215,"Live entertainment, excluding sports",213,DLIGRC,6530
+1994,216,Spectator sports,213,DSPERC,6790
+1994,217,Museums and libraries,210,DMUSRC,2375
+1994,226,Gambling,209,DGAMRC,39608
+1994,227,Casino gambling,226,DCASRC,24076
+1994,228,Lotteries,226,DLOTRC,12013
+1994,229,Pari-mutuel net receipts,226,DPARRC,3519
+1995,1,Personal consumption expenditures,,DPCERC,4962590
+1995,209,Recreation services,,DRCARC,181092
+1995,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,69534
+1995,211,Membership clubs and participant sports centers,210,DMDFRC,18599
+1995,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,28352
+1995,213,Admissions to specified spectator amusements,210,DADMRC,20085
+1995,214,Motion picture theaters,213,DMOVRC,5612
+1995,215,"Live entertainment, excluding sports",213,DLIGRC,7040
+1995,216,Spectator sports,213,DSPERC,7433
+1995,217,Museums and libraries,210,DMUSRC,2499
+1995,226,Gambling,209,DGAMRC,45418
+1995,227,Casino gambling,226,DCASRC,28528
+1995,228,Lotteries,226,DLOTRC,13188
+1995,229,Pari-mutuel net receipts,226,DPARRC,3702
+1996,1,Personal consumption expenditures,,DPCERC,5244596
+1996,209,Recreation services,,DRCARC,195583
+1996,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,74606
+1996,211,Membership clubs and participant sports centers,210,DMDFRC,20272
+1996,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,29343
+1996,213,Admissions to specified spectator amusements,210,DADMRC,22443
+1996,214,Motion picture theaters,213,DMOVRC,6099
+1996,215,"Live entertainment, excluding sports",213,DLIGRC,7494
+1996,216,Spectator sports,213,DSPERC,8851
+1996,217,Museums and libraries,210,DMUSRC,2548
+1996,226,Gambling,209,DGAMRC,50291
+1996,227,Casino gambling,226,DCASRC,32454
+1996,228,Lotteries,226,DLOTRC,13980
+1996,229,Pari-mutuel net receipts,226,DPARRC,3857
+1997,1,Personal consumption expenditures,,DPCERC,5536790
+1997,209,Recreation services,,DRCARC,208317
+1997,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,78994
+1997,211,Membership clubs and participant sports centers,210,DMDFRC,24329
+1997,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,28362
+1997,213,Admissions to specified spectator amusements,210,DADMRC,23660
+1997,214,Motion picture theaters,213,DMOVRC,6608
+1997,215,"Live entertainment, excluding sports",213,DLIGRC,7851
+1997,216,Spectator sports,213,DSPERC,9202
+1997,217,Museums and libraries,210,DMUSRC,2643
+1997,226,Gambling,209,DGAMRC,54513
+1997,227,Casino gambling,226,DCASRC,36249
+1997,228,Lotteries,226,DLOTRC,14247
+1997,229,Pari-mutuel net receipts,226,DPARRC,4018
+1998,1,Personal consumption expenditures,,DPCERC,5877248
+1998,209,Recreation services,,DRCARC,220204
+1998,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,83320
+1998,211,Membership clubs and participant sports centers,210,DMDFRC,24955
+1998,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,29360
+1998,213,Admissions to specified spectator amusements,210,DADMRC,26060
+1998,214,Motion picture theaters,213,DMOVRC,7226
+1998,215,"Live entertainment, excluding sports",213,DLIGRC,8742
+1998,216,Spectator sports,213,DSPERC,10092
+1998,217,Museums and libraries,210,DMUSRC,2945
+1998,226,Gambling,209,DGAMRC,55881
+1998,227,Casino gambling,226,DCASRC,37141
+1998,228,Lotteries,226,DLOTRC,14453
+1998,229,Pari-mutuel net receipts,226,DPARRC,4287
+1999,1,Personal consumption expenditures,,DPCERC,6283758
+1999,209,Recreation services,,DRCARC,238055
+1999,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,87287
+1999,211,Membership clubs and participant sports centers,210,DMDFRC,25890
+1999,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,29964
+1999,213,Admissions to specified spectator amusements,210,DADMRC,28127
+1999,214,Motion picture theaters,213,DMOVRC,7948
+1999,215,"Live entertainment, excluding sports",213,DLIGRC,9504
+1999,216,Spectator sports,213,DSPERC,10675
+1999,217,Museums and libraries,210,DMUSRC,3306
+1999,226,Gambling,209,DGAMRC,62341
+1999,227,Casino gambling,226,DCASRC,43297
+1999,228,Lotteries,226,DLOTRC,14519
+1999,229,Pari-mutuel net receipts,226,DPARRC,4525
+2000,1,Personal consumption expenditures,,DPCERC,6767179
+2000,209,Recreation services,,DRCARC,254390
+2000,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,91929
+2000,211,Membership clubs and participant sports centers,210,DMDFRC,26391
+2000,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,31122
+2000,213,Admissions to specified spectator amusements,210,DADMRC,30616
+2000,214,Motion picture theaters,213,DMOVRC,8611
+2000,215,"Live entertainment, excluding sports",213,DLIGRC,10364
+2000,216,Spectator sports,213,DSPERC,11642
+2000,217,Museums and libraries,210,DMUSRC,3800
+2000,226,Gambling,209,DGAMRC,67556
+2000,227,Casino gambling,226,DCASRC,48379
+2000,228,Lotteries,226,DLOTRC,14489
+2000,229,Pari-mutuel net receipts,226,DPARRC,4688
+2001,1,Personal consumption expenditures,,DPCERC,7073801
+2001,209,Recreation services,,DRCARC,262290
+2001,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,94316
+2001,211,Membership clubs and participant sports centers,210,DMDFRC,26619
+2001,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,31335
+2001,213,Admissions to specified spectator amusements,210,DADMRC,32310
+2001,214,Motion picture theaters,213,DMOVRC,8993
+2001,215,"Live entertainment, excluding sports",213,DLIGRC,11104
+2001,216,Spectator sports,213,DSPERC,12213
+2001,217,Museums and libraries,210,DMUSRC,4051
+2001,226,Gambling,209,DGAMRC,69990
+2001,227,Casino gambling,226,DCASRC,50120
+2001,228,Lotteries,226,DLOTRC,15170
+2001,229,Pari-mutuel net receipts,226,DPARRC,4700
+2002,1,Personal consumption expenditures,,DPCERC,7348941
+2002,209,Recreation services,,DRCARC,271403
+2002,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,97512
+2002,211,Membership clubs and participant sports centers,210,DMDFRC,27475
+2002,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,30233
+2002,213,Admissions to specified spectator amusements,210,DADMRC,35018
+2002,214,Motion picture theaters,213,DMOVRC,9597
+2002,215,"Live entertainment, excluding sports",213,DLIGRC,11880
+2002,216,Spectator sports,213,DSPERC,13541
+2002,217,Museums and libraries,210,DMUSRC,4787
+2002,226,Gambling,209,DGAMRC,74057
+2002,227,Casino gambling,226,DCASRC,52938
+2002,228,Lotteries,226,DLOTRC,16249
+2002,229,Pari-mutuel net receipts,226,DPARRC,4871
+2003,1,Personal consumption expenditures,,DPCERC,7740749
+2003,209,Recreation services,,DRCARC,288865
+2003,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,103806
+2003,211,Membership clubs and participant sports centers,210,DMDFRC,29294
+2003,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,31393
+2003,213,Admissions to specified spectator amusements,210,DADMRC,37919
+2003,214,Motion picture theaters,213,DMOVRC,9907
+2003,215,"Live entertainment, excluding sports",213,DLIGRC,13854
+2003,216,Spectator sports,213,DSPERC,14158
+2003,217,Museums and libraries,210,DMUSRC,5199
+2003,226,Gambling,209,DGAMRC,81134
+2003,227,Casino gambling,226,DCASRC,59472
+2003,228,Lotteries,226,DLOTRC,16947
+2003,229,Pari-mutuel net receipts,226,DPARRC,4715
+2004,1,Personal consumption expenditures,,DPCERC,8231960
+2004,209,Recreation services,,DRCARC,311479
+2004,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,110303
+2004,211,Membership clubs and participant sports centers,210,DMDFRC,31834
+2004,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,32076
+2004,213,Admissions to specified spectator amusements,210,DADMRC,40812
+2004,214,Motion picture theaters,213,DMOVRC,9950
+2004,215,"Live entertainment, excluding sports",213,DLIGRC,15903
+2004,216,Spectator sports,213,DSPERC,14959
+2004,217,Museums and libraries,210,DMUSRC,5581
+2004,226,Gambling,209,DGAMRC,89866
+2004,227,Casino gambling,226,DCASRC,67577
+2004,228,Lotteries,226,DLOTRC,17523
+2004,229,Pari-mutuel net receipts,226,DPARRC,4765
+2005,1,Personal consumption expenditures,,DPCERC,8769066
+2005,209,Recreation services,,DRCARC,328124
+2005,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,117938
+2005,211,Membership clubs and participant sports centers,210,DMDFRC,34315
+2005,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,33565
+2005,213,Admissions to specified spectator amusements,210,DADMRC,43701
+2005,214,Motion picture theaters,213,DMOVRC,9741
+2005,215,"Live entertainment, excluding sports",213,DLIGRC,18253
+2005,216,Spectator sports,213,DSPERC,15707
+2005,217,Museums and libraries,210,DMUSRC,6357
+2005,226,Gambling,209,DGAMRC,96091
+2005,227,Casino gambling,226,DCASRC,72941
+2005,228,Lotteries,226,DLOTRC,18516
+2005,229,Pari-mutuel net receipts,226,DPARRC,4635
+2006,1,Personal consumption expenditures,,DPCERC,9277236
+2006,209,Recreation services,,DRCARC,351278
+2006,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,127219
+2006,211,Membership clubs and participant sports centers,210,DMDFRC,37352
+2006,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,34989
+2006,213,Admissions to specified spectator amusements,210,DADMRC,48402
+2006,214,Motion picture theaters,213,DMOVRC,10371
+2006,215,"Live entertainment, excluding sports",213,DLIGRC,20735
+2006,216,Spectator sports,213,DSPERC,17296
+2006,217,Museums and libraries,210,DMUSRC,6476
+2006,226,Gambling,209,DGAMRC,104111
+2006,227,Casino gambling,226,DCASRC,79819
+2006,228,Lotteries,226,DLOTRC,19657
+2006,229,Pari-mutuel net receipts,226,DPARRC,4635
+2007,1,Personal consumption expenditures,,DPCERC,9746594
+2007,209,Recreation services,,DRCARC,375594
+2007,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,137296
+2007,211,Membership clubs and participant sports centers,210,DMDFRC,40722
+2007,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,36848
+2007,213,Admissions to specified spectator amusements,210,DADMRC,53573
+2007,214,Motion picture theaters,213,DMOVRC,10885
+2007,215,"Live entertainment, excluding sports",213,DLIGRC,23647
+2007,216,Spectator sports,213,DSPERC,19041
+2007,217,Museums and libraries,210,DMUSRC,6153
+2007,226,Gambling,209,DGAMRC,109260
+2007,227,Casino gambling,226,DCASRC,84449
+2007,228,Lotteries,226,DLOTRC,20377
+2007,229,Pari-mutuel net receipts,226,DPARRC,4433
+2008,1,Personal consumption expenditures,,DPCERC,10050083
+2008,209,Recreation services,,DRCARC,389069
+2008,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,141788
+2008,211,Membership clubs and participant sports centers,210,DMDFRC,41447
+2008,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,38712
+2008,213,Admissions to specified spectator amusements,210,DADMRC,55283
+2008,214,Motion picture theaters,213,DMOVRC,11113
+2008,215,"Live entertainment, excluding sports",213,DLIGRC,24598
+2008,216,Spectator sports,213,DSPERC,19572
+2008,217,Museums and libraries,210,DMUSRC,6346
+2008,226,Gambling,209,DGAMRC,110723
+2008,227,Casino gambling,226,DCASRC,86176
+2008,228,Lotteries,226,DLOTRC,20447
+2008,229,Pari-mutuel net receipts,226,DPARRC,4099
+2009,1,Personal consumption expenditures,,DPCERC,9891218
+2009,209,Recreation services,,DRCARC,388399
+2009,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,141185
+2009,211,Membership clubs and participant sports centers,210,DMDFRC,40208
+2009,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,38218
+2009,213,Admissions to specified spectator amusements,210,DADMRC,56470
+2009,214,Motion picture theaters,213,DMOVRC,11825
+2009,215,"Live entertainment, excluding sports",213,DLIGRC,25529
+2009,216,Spectator sports,213,DSPERC,19116
+2009,217,Museums and libraries,210,DMUSRC,6289
+2009,226,Gambling,209,DGAMRC,107215
+2009,227,Casino gambling,226,DCASRC,83116
+2009,228,Lotteries,226,DLOTRC,20314
+2009,229,Pari-mutuel net receipts,226,DPARRC,3786
+2010,1,Personal consumption expenditures,,DPCERC,10260256
+2010,209,Recreation services,,DRCARC,403743
+2010,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,146084
+2010,211,Membership clubs and participant sports centers,210,DMDFRC,40901
+2010,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,40059
+2010,213,Admissions to specified spectator amusements,210,DADMRC,58654
+2010,214,Motion picture theaters,213,DMOVRC,12281
+2010,215,"Live entertainment, excluding sports",213,DLIGRC,26693
+2010,216,Spectator sports,213,DSPERC,19679
+2010,217,Museums and libraries,210,DMUSRC,6471
+2010,226,Gambling,209,DGAMRC,109368
+2010,227,Casino gambling,226,DCASRC,84836
+2010,228,Lotteries,226,DLOTRC,20772
+2010,229,Pari-mutuel net receipts,226,DPARRC,3760
+2011,1,Personal consumption expenditures,,DPCERC,10698857
+2011,209,Recreation services,,DRCARC,409015
+2011,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,147204
+2011,211,Membership clubs and participant sports centers,210,DMDFRC,41715
+2011,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,41372
+2011,213,Admissions to specified spectator amusements,210,DADMRC,56980
+2011,214,Motion picture theaters,213,DMOVRC,11362
+2011,215,"Live entertainment, excluding sports",213,DLIGRC,25129
+2011,216,Spectator sports,213,DSPERC,20489
+2011,217,Museums and libraries,210,DMUSRC,7137
+2011,226,Gambling,209,DGAMRC,111455
+2011,227,Casino gambling,226,DCASRC,86097
+2011,228,Lotteries,226,DLOTRC,21838
+2011,229,Pari-mutuel net receipts,226,DPARRC,3520
+2012,1,Personal consumption expenditures,,DPCERC,11047363
+2012,209,Recreation services,,DRCARC,430769
+2012,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,153667
+2012,211,Membership clubs and participant sports centers,210,DMDFRC,43789
+2012,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,44260
+2012,213,Admissions to specified spectator amusements,210,DADMRC,58145
+2012,214,Motion picture theaters,213,DMOVRC,12352
+2012,215,"Live entertainment, excluding sports",213,DLIGRC,24887
+2012,216,Spectator sports,213,DSPERC,20905
+2012,217,Museums and libraries,210,DMUSRC,7474
+2012,226,Gambling,209,DGAMRC,115467
+2012,227,Casino gambling,226,DCASRC,88852
+2012,228,Lotteries,226,DLOTRC,23115
+2012,229,Pari-mutuel net receipts,226,DPARRC,3501
+2013,1,Personal consumption expenditures,,DPCERC,11388233
+2013,209,Recreation services,,DRCARC,448657
+2013,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,161492
+2013,211,Membership clubs and participant sports centers,210,DMDFRC,45752
+2013,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,47423
+2013,213,Admissions to specified spectator amusements,210,DADMRC,59856
+2013,214,Motion picture theaters,213,DMOVRC,12632
+2013,215,"Live entertainment, excluding sports",213,DLIGRC,25048
+2013,216,Spectator sports,213,DSPERC,22176
+2013,217,Museums and libraries,210,DMUSRC,8461
+2013,226,Gambling,209,DGAMRC,120262
+2013,227,Casino gambling,226,DCASRC,92925
+2013,228,Lotteries,226,DLOTRC,23822
+2013,229,Pari-mutuel net receipts,226,DPARRC,3515
+2014,1,Personal consumption expenditures,,DPCERC,11874450
+2014,209,Recreation services,,DRCARC,471076
+2014,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,171425
+2014,211,Membership clubs and participant sports centers,210,DMDFRC,47686
+2014,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,51256
+2014,213,Admissions to specified spectator amusements,210,DADMRC,63185
+2014,214,Motion picture theaters,213,DMOVRC,12691
+2014,215,"Live entertainment, excluding sports",213,DLIGRC,27104
+2014,216,Spectator sports,213,DSPERC,23391
+2014,217,Museums and libraries,210,DMUSRC,9297
+2014,226,Gambling,209,DGAMRC,124574
+2014,227,Casino gambling,226,DCASRC,97105
+2014,228,Lotteries,226,DLOTRC,24022
+2014,229,Pari-mutuel net receipts,226,DPARRC,3447
+2015,1,Personal consumption expenditures,,DPCERC,12297438
+2015,209,Recreation services,,DRCARC,499689
+2015,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,183501
+2015,211,Membership clubs and participant sports centers,210,DMDFRC,50494
+2015,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,56707
+2015,213,Admissions to specified spectator amusements,210,DADMRC,66688
+2015,214,Motion picture theaters,213,DMOVRC,13412
+2015,215,"Live entertainment, excluding sports",213,DLIGRC,29910
+2015,216,Spectator sports,213,DSPERC,23365
+2015,217,Museums and libraries,210,DMUSRC,9613
+2015,226,Gambling,209,DGAMRC,129813
+2015,227,Casino gambling,226,DCASRC,101298
+2015,228,Lotteries,226,DLOTRC,25001
+2015,229,Pari-mutuel net receipts,226,DPARRC,3514
+2016,1,Personal consumption expenditures,,DPCERC,12726849
+2016,209,Recreation services,,DRCARC,528527
+2016,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,196124
+2016,211,Membership clubs and participant sports centers,210,DMDFRC,53565
+2016,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,61558
+2016,213,Admissions to specified spectator amusements,210,DADMRC,70977
+2016,214,Motion picture theaters,213,DMOVRC,13882
+2016,215,"Live entertainment, excluding sports",213,DLIGRC,32405
+2016,216,Spectator sports,213,DSPERC,24690
+2016,217,Museums and libraries,210,DMUSRC,10024
+2016,226,Gambling,209,DGAMRC,135164
+2016,227,Casino gambling,226,DCASRC,105720
+2016,228,Lotteries,226,DLOTRC,25927
+2016,229,Pari-mutuel net receipts,226,DPARRC,3517
+2017,1,Personal consumption expenditures,,DPCERC,13290626
+2017,209,Recreation services,,DRCARC,555221
+2017,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,209734
+2017,211,Membership clubs and participant sports centers,210,DMDFRC,56076
+2017,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,66815
+2017,213,Admissions to specified spectator amusements,210,DADMRC,75330
+2017,214,Motion picture theaters,213,DMOVRC,13282
+2017,215,"Live entertainment, excluding sports",213,DLIGRC,34922
+2017,216,Spectator sports,213,DSPERC,27126
+2017,217,Museums and libraries,210,DMUSRC,11513
+2017,226,Gambling,209,DGAMRC,142270
+2017,227,Casino gambling,226,DCASRC,111858
+2017,228,Lotteries,226,DLOTRC,26613
+2017,229,Pari-mutuel net receipts,226,DPARRC,3799
+2018,1,Personal consumption expenditures,,DPCERC,13934442
+2018,209,Recreation services,,DRCARC,575902
+2018,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,221129
+2018,211,Membership clubs and participant sports centers,210,DMDFRC,58096
+2018,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,71203
+2018,213,Admissions to specified spectator amusements,210,DADMRC,80256
+2018,214,Motion picture theaters,213,DMOVRC,14176
+2018,215,"Live entertainment, excluding sports",213,DLIGRC,36949
+2018,216,Spectator sports,213,DSPERC,29131
+2018,217,Museums and libraries,210,DMUSRC,11574
+2018,226,Gambling,209,DGAMRC,147315
+2018,227,Casino gambling,226,DCASRC,115839
+2018,228,Lotteries,226,DLOTRC,27445
+2018,229,Pari-mutuel net receipts,226,DPARRC,4032
+2019,1,Personal consumption expenditures,,DPCERC,14437543
+2019,209,Recreation services,,DRCARC,597209
+2019,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,233140
+2019,211,Membership clubs and participant sports centers,210,DMDFRC,60832
+2019,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,75323
+2019,213,Admissions to specified spectator amusements,210,DADMRC,84338
+2019,214,Motion picture theaters,213,DMOVRC,13601
+2019,215,"Live entertainment, excluding sports",213,DLIGRC,39388
+2019,216,Spectator sports,213,DSPERC,31349
+2019,217,Museums and libraries,210,DMUSRC,12648
+2019,226,Gambling,209,DGAMRC,147834
+2019,227,Casino gambling,226,DCASRC,116106
+2019,228,Lotteries,226,DLOTRC,27495
+2019,229,Pari-mutuel net receipts,226,DPARRC,4233
+2020,1,Personal consumption expenditures,,DPCERC,14231353
+2020,209,Recreation services,,DRCARC,470207
+2020,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,136065
+2020,211,Membership clubs and participant sports centers,210,DMDFRC,43365
+2020,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,46410
+2020,213,Admissions to specified spectator amusements,210,DADMRC,36991
+2020,214,Motion picture theaters,213,DMOVRC,3298
+2020,215,"Live entertainment, excluding sports",213,DLIGRC,19493
+2020,216,Spectator sports,213,DSPERC,14200
+2020,217,Museums and libraries,210,DMUSRC,9298
+2020,226,Gambling,209,DGAMRC,125218
+2020,227,Casino gambling,226,DCASRC,93122
+2020,228,Lotteries,226,DLOTRC,28973
+2020,229,Pari-mutuel net receipts,226,DPARRC,3123
+2021,1,Personal consumption expenditures,,DPCERC,16114831
+2021,209,Recreation services,,DRCARC,576772
+2021,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,182676
+2021,211,Membership clubs and participant sports centers,210,DMDFRC,56433
+2021,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,60381
+2021,213,Admissions to specified spectator amusements,210,DADMRC,52538
+2021,214,Motion picture theaters,213,DMOVRC,6117
+2021,215,"Live entertainment, excluding sports",213,DLIGRC,25333
+2021,216,Spectator sports,213,DSPERC,21088
+2021,217,Museums and libraries,210,DMUSRC,13324
+2021,226,Gambling,209,DGAMRC,161187
+2021,227,Casino gambling,226,DCASRC,124889
+2021,228,Lotteries,226,DLOTRC,32012
+2021,229,Pari-mutuel net receipts,226,DPARRC,4286
+2022,1,Personal consumption expenditures,,DPCERC,17670764
+2022,209,Recreation services,,DRCARC,677291
+2022,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,244994
+2022,211,Membership clubs and participant sports centers,210,DMDFRC,65775
+2022,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,83054
+2022,213,Admissions to specified spectator amusements,210,DADMRC,82368
+2022,214,Motion picture theaters,213,DMOVRC,10057
+2022,215,"Live entertainment, excluding sports",213,DLIGRC,39474
+2022,216,Spectator sports,213,DSPERC,32838
+2022,217,Museums and libraries,210,DMUSRC,13798
+2022,226,Gambling,209,DGAMRC,177278
+2022,227,Casino gambling,226,DCASRC,138584
+2022,228,Lotteries,226,DLOTRC,33800
+2022,229,Pari-mutuel net receipts,226,DPARRC,4894
+2023,1,Personal consumption expenditures,,DPCERC,18772629
+2023,209,Recreation services,,DRCARC,734531
+2023,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,277529
+2023,211,Membership clubs and participant sports centers,210,DMDFRC,74920
+2023,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,88743
+2023,213,Admissions to specified spectator amusements,210,DADMRC,98409
+2023,214,Motion picture theaters,213,DMOVRC,11768
+2023,215,"Live entertainment, excluding sports",213,DLIGRC,49571
+2023,216,Spectator sports,213,DSPERC,37070
+2023,217,Museums and libraries,210,DMUSRC,15457
+2023,226,Gambling,209,DGAMRC,186717
+2023,227,Casino gambling,226,DCASRC,146445
+2023,228,Lotteries,226,DLOTRC,34719
+2023,229,Pari-mutuel net receipts,226,DPARRC,5552
+2024,1,Personal consumption expenditures,,DPCERC,19822499
+2024,209,Recreation services,,DRCARC,766420
+2024,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,290332
+2024,211,Membership clubs and participant sports centers,210,DMDFRC,81457
+2024,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,87711
+2024,213,Admissions to specified spectator amusements,210,DADMRC,104901
+2024,214,Motion picture theaters,213,DMOVRC,11506
+2024,215,"Live entertainment, excluding sports",213,DLIGRC,52456
+2024,216,Spectator sports,213,DSPERC,40939
+2024,217,Museums and libraries,210,DMUSRC,16263
+2024,226,Gambling,209,DGAMRC,197209
+2024,227,Casino gambling,226,DCASRC,152068
+2024,228,Lotteries,226,DLOTRC,39344
+2024,229,Pari-mutuel net receipts,226,DPARRC,5797
+2025,1,Personal consumption expenditures,,DPCERC,20870150
+2025,209,Recreation services,,DRCARC,804681
+2025,210,"Membership clubs, sports centers, parks, theaters, and museums",209,DRLSRC,306469
+2025,211,Membership clubs and participant sports centers,210,DMDFRC,84610
+2025,212,"Amusement parks, campgrounds, and related recreational services",210,DORSRC,91606
+2025,213,Admissions to specified spectator amusements,210,DADMRC,112458
+2025,214,Motion picture theaters,213,DMOVRC,11656
+2025,215,"Live entertainment, excluding sports",213,DLIGRC,57289
+2025,216,Spectator sports,213,DSPERC,43512
+2025,217,Museums and libraries,210,DMUSRC,17796
+2025,226,Gambling,209,DGAMRC,214027
+2025,227,Casino gambling,226,DCASRC,162312
+2025,228,Lotteries,226,DLOTRC,45443
+2025,229,Pari-mutuel net receipts,226,DPARRC,6272

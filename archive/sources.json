@@ -1,0 +1,26 @@
+{
+  "retrieved": "2026-11-28",
+  "files": [
+    {
+      "name": "NipaDataA.txt",
+      "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt",
+      "bytes": 12094214,
+      "lastModified": "Wed, 25 Nov 2026 13:30:02 GMT",
+      "sha256": "ee5f1db60c96fa17784a6efe7c728f57a993187318b2989bea2fd296fd7f5b3c"
+    },
+    {
+      "name": "SeriesRegister.txt",
+      "url": "https://apps.bea.gov/national/Release/TXT/SeriesRegister.txt",
+      "bytes": 968671,
+      "lastModified": "Wed, 25 Nov 2026 13:30:03 GMT",
+      "sha256": "ca115f99e36952117ab91fdecc1b1a602296d6d70ee05ab5efec0a76d093c0d0"
+    },
+    {
+      "name": "TablesRegister.txt",
+      "url": "https://apps.bea.gov/national/Release/TXT/TablesRegister.txt",
+      "bytes": 30329,
+      "lastModified": "Wed, 25 Nov 2026 13:30:04 GMT",
+      "sha256": "b157006a64691e479f8dc37a9268c2bdcc8ce19db44df14354a0e9ebe38b2c8f"
+    }
+  ]
+}
