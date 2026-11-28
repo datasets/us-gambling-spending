@@ -1,6 +1,6 @@
 # Fact check: us-gambling-spending
 
-Claim (README "What stands out"): As of 2025, Americans spent $214.0 billion on gambling after winnings were paid out, 1.90 times the $112.5 billion spent on admissions to movies, live entertainment and spectator sports. In 1959 gambling was $0.64 billion against $1.63 billion. Gambling first came out ahead in 1980 ($6.70 billion against $6.39 billion) and has stayed ahead every year since. Also: casino $162.3bn (76%), lotteries $45.4bn (from $1m in 1959), pari-mutuel $6.3bn; gambling 1.03% of PCE in 2025, peak 1.12% in 2006; 2020 admissions $37.0bn vs gambling $125.2bn.
+Claim (README "What stands out"): As of 2025, Americans spent $214.0 billion on gambling after winnings were paid out, 1.90 times the $112.5 billion spent on admissions to movies, live entertainment and spectator sports. In 1959 gambling was $0.64 billion against $1.63 billion. Gambling first came out ahead in 1980 ($6.70 billion against $6.39 billion) and remained ahead through 2025. Also: casino $162.3bn (76%), lotteries $45.4bn (from $1m in 1959), pari-mutuel $6.3bn; gambling 1.03% of PCE in 2025, peak 1.12% in 2006; 2020 admissions $37.0bn vs gambling $125.2bn.
 
 Lines: 226 Gambling, 213 Admissions to specified spectator amusements (= 214 + 215 + 216), 227-229 gambling parts, 1 total PCE. Values in `million_usd`.
 

@@ -1,7 +1,7 @@
 {
   "name": "us-gambling-spending",
   "title": "US Consumer Spending on Gambling and Recreation Admissions, 1929-2025",
-  "description": "Annual US personal consumption expenditures on gambling (casino gambling, lotteries and pari-mutuel net receipts, measured net of winnings) and on recreation admissions (movies, live entertainment, spectator sports, museums, amusement parks, membership clubs), with recreation services and total personal consumption expenditures for scale. Millions of current (nominal) US dollars, from the US Bureau of Economic Analysis (BEA) NIPA Table 2.4.5U, Personal Consumption Expenditures by Type of Product, as of the BEA release of 25 November 2026. Gambling, recreation services, line 210 and total PCE start in 1929; the other lines start in 1959.",
+  "description": "Annual US personal consumption expenditures on gambling (casino gambling, lotteries and pari-mutuel net receipts, measured net of winnings) and on recreation admissions (movies, live entertainment, spectator sports, museums, amusement parks, membership clubs), with recreation services and total personal consumption expenditures for scale. Millions of current (nominal) US dollars, from the US Bureau of Economic Analysis (BEA) NIPA personal consumption expenditure series (BEA flat files), with lines as in Table 2.4.5U from 1959; for lines 1, 209, 210 and 226, earlier history (1929-1958) is from the same BEA series, which corresponds to Table 2.4.5 lines 1, 76, 77 and 79. BEA release of 25 November 2026. Gambling, recreation services, line 210 and total PCE start in 1929; the other lines start in 1959.",
   "status": "structured",
   "licenses": [
     {
