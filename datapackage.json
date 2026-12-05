@@ -1,7 +1,7 @@
 {
   "name": "us-gambling-spending",
-  "title": "US Spending on Gambling and Entertainment",
-  "description": "What Americans spend on gambling, after winnings, and on tickets to films, shows and sports, every year since 1959. In 2025 gambling took $214 billion, almost twice the $113 billion spent on tickets.",
+  "title": "US Spending on Gambling and Entertainment Tickets",
+  "description": "What Americans spend on gambling, after winnings, and on tickets to films, shows and sports, every year since 1959. In 2025 gambling took $214 billion, almost twice the $112 billion spent on tickets.",
   "status": "structured",
   "licenses": [
     {
@@ -109,7 +109,7 @@
     {
       "name": "gambling-vs-tickets",
       "title": "Gambling against entertainment tickets since 1959",
-      "description": "What Americans spend on gambling after winnings, against tickets to films, live shows and sports, in current dollars. Gambling overtook tickets in 1980. By 2025 it was $214 billion against $113 billion, almost twice as much. The 2020 dip in tickets is the pandemic.",
+      "description": "What Americans spend on gambling after winnings, against tickets to films, live shows and sports, in current dollars. Gambling overtook tickets in 1980. By 2025 it was $214 billion against $112 billion, almost twice as much. Ticket spending fell sharply in 2020, during the pandemic.",
       "resourceName": "gambling-vs-tickets",
       "specType": "plot",
       "spec": {
@@ -178,7 +178,7 @@
               {
                 "year": 2013,
                 "v": 38,
-                "label": "Tickets: $113bn in 2025"
+                "label": "Tickets: $112bn in 2025"
               }
             ],
             "x": "year",

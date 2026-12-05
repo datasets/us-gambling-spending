@@ -1,15 +1,15 @@
-Americans spent $214 billion on gambling in 2025, after their winnings were paid back: almost twice the $113 billion they spent on tickets to films, concerts, theatre and sports. In 1959 it was the other way round.
+Americans spent $214 billion on gambling in 2025, after their winnings were paid back: almost twice the $112 billion they spent on tickets to films, concerts, theatre and sports. In 1959 it was the other way round.
 
 This dataset gives what Americans spend each year on gambling (casinos, lotteries and betting on horse races) and on entertainment (cinema, live shows, spectator sports, museums, amusement parks and clubs), with total consumer spending for scale. The figures come from the US Bureau of Economic Analysis (BEA): gambling since 1929, the other categories since 1959.
 
 ## What stands out
 
-- **Gambling overtook entertainment tickets in 1980 and has stayed ahead.** In 1959 Americans spent $640 million on gambling and $1.6 billion on tickets to films, shows and sports. By 2025 it was $214 billion against $113 billion.
-- **Casinos take most of it.** Casino gambling was $162 billion in 2025, three-quarters of the total. Lotteries were $45 billion and horse-race betting $6 billion.
+- **Gambling overtook entertainment tickets in 1980 and has stayed ahead.** In 1959 Americans spent $640 million on gambling and $1.6 billion on tickets to films, shows and sports. By 2025 it was $214 billion against $112 billion.
+- **Casinos take most of it.** Casino gambling was $162 billion in 2025, three-quarters of the total. Lotteries were $45 billion and pari-mutuel betting, such as on horse races, $6 billion.
 - **Gambling takes about 1% of all consumer spending,** just below its 2006 peak of 1.1%.
 - **The pandemic widened the gap.** In 2020 ticket spending fell to $37 billion while gambling fell less, to $125 billion: more than three times as much.
 
-These are current dollars, not adjusted for inflation; the comparison between the two is unaffected.
+These figures compare nominal spending, not inflation-adjusted consumption.
 
 ## Data
 
@@ -44,7 +44,7 @@ Recreation services (line 209) also includes lines not in this dataset (audio-vi
 
 ## Method
 
-The figures are personal consumption expenditures in millions of current (nominal) US dollars, from the BEA's NIPA flat files, with lines as in Table 2.4.5U, Personal Consumption Expenditures by Type of Product, which starts in 1959. For lines 1, 209, 210 and 226, the history from 1929 to 1958 comes from the same BEA series, which correspond to lines 1, 76, 77 and 79 of Table 2.4.5. Gambling is measured net of winnings: what players stake minus what is paid back to them. The chart table is computed from the full series by `scripts/build.mjs`.
+The figures are personal consumption expenditures in millions of current (nominal) US dollars, from the BEA's NIPA flat files, with lines as in Table 2.4.5U, Personal Consumption Expenditures by Type of Product, which starts in 1959. For lines 1, 209, 210 and 226, the history from 1929 to 1958 comes from the same BEA series, which correspond to lines 1, 76, 77 and 79 of Table 2.4.5. Gambling is measured net of winnings: what players stake minus what is paid back to them ([BEA explains](https://apps.bea.gov/scb/issues/2021/02-february/0221-illegal-activity.htm) gambling services as players' net losses). The chart table is computed from the full series by `scripts/build.mjs`.
 
 ## Caveats
 
