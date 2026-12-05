@@ -1,7 +1,7 @@
 {
   "name": "us-gambling-spending",
-  "title": "US Consumer Spending on Gambling and Recreation Admissions, 1929-2025",
-  "description": "Annual US personal consumption expenditures on gambling (casino gambling, lotteries and pari-mutuel net receipts, measured net of winnings) and on recreation admissions (movies, live entertainment, spectator sports, museums, amusement parks, membership clubs), with recreation services and total personal consumption expenditures for scale. Millions of current (nominal) US dollars, from the US Bureau of Economic Analysis (BEA) NIPA personal consumption expenditure series (BEA flat files), with lines as in Table 2.4.5U from 1959; for lines 1, 209, 210 and 226, earlier history (1929-1958) is from the same BEA series, which corresponds to Table 2.4.5 lines 1, 76, 77 and 79. BEA release of 25 November 2026. Gambling, recreation services, line 210 and total PCE start in 1929; the other lines start in 1959.",
+  "title": "US Spending on Gambling and Entertainment",
+  "description": "What Americans spend on gambling, after winnings, and on tickets to films, shows and sports, every year since 1959. In 2025 gambling took $214 billion, almost twice the $113 billion spent on tickets.",
   "status": "structured",
   "licenses": [
     {
@@ -20,8 +20,45 @@
       "path": "https://apps.bea.gov/iTable/?reqid=19&step=2&isuri=1&categories=underlying"
     }
   ],
-  "upkeep": { "mode": "frozen", "snapshot": "2026-11-28" },
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-11-28"
+  },
   "resources": [
+    {
+      "path": "data/gambling-vs-tickets.csv",
+      "name": "gambling-vs-tickets",
+      "title": "Gambling against entertainment tickets, billions of dollars, by year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "gambling_billions",
+            "type": "number",
+            "description": "Consumer spending on gambling, net of winnings (BEA line 226), billions of current US dollars."
+          },
+          {
+            "name": "tickets_billions",
+            "type": "number",
+            "description": "Consumer spending on admissions to films, live entertainment and spectator sports (BEA line 213), billions of current US dollars."
+          },
+          {
+            "name": "gambling_share_pct",
+            "type": "number",
+            "description": "Gambling as a percentage of all personal consumption expenditures (line 226 / line 1)."
+          }
+        ],
+        "primaryKey": [
+          "year"
+        ]
+      }
+    },
     {
       "path": "data/us-gambling-spending.csv",
       "name": "spending",
@@ -30,42 +67,206 @@
       "encoding": "utf-8",
       "schema": {
         "fields": [
-          { "name": "year", "type": "integer", "description": "Calendar year. 1929-2025 for lines 1, 209, 210 and 226; 1959-2025 for the other lines." },
-          { "name": "line", "type": "integer", "description": "Line number in BEA NIPA Table 2.4.5U (as of the 25 November 2026 release). Lines: 1, 209-217, 226-229." },
-          { "name": "category", "type": "string", "description": "BEA's label for the line, with BEA's footnote references removed (for example \"Gambling (91)\" becomes \"Gambling\"; the number is the category's line in Table 2.5.5, PCE by function)." },
-          { "name": "parent_line", "type": "integer", "description": "The line this one is part of, within this dataset: 210 and 226 are parts of 209; 211, 212, 213 and 217 are parts of 210; 214-216 are parts of 213; 227-229 are parts of 226. Empty for line 1 (total PCE) and line 209 (recreation services, itself part of household services). Parts can differ from their parent by a million or so because BEA rounds each line separately." },
-          { "name": "series_code", "type": "string", "description": "BEA NIPA series code for the line, current dollars (for example DGAMRC for gambling). The same code appears in other BEA tables and, with suffix 1A027NBEA, in FRED." },
-          { "name": "million_usd", "type": "integer", "description": "Personal consumption expenditures in millions of current (nominal) US dollars, not adjusted for inflation, as published by BEA. Gambling lines are net of winnings: wagers minus prizes paid out." }
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year. 1929-2025 for lines 1, 209, 210 and 226; 1959-2025 for the other lines."
+          },
+          {
+            "name": "line",
+            "type": "integer",
+            "description": "Line number in BEA NIPA Table 2.4.5U (as of the 25 November 2026 release). Lines: 1, 209-217, 226-229."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "BEA's label for the line, with BEA's footnote references removed (for example \"Gambling (91)\" becomes \"Gambling\"; the number is the category's line in Table 2.5.5, PCE by function)."
+          },
+          {
+            "name": "parent_line",
+            "type": "integer",
+            "description": "The line this one is part of, within this dataset: 210 and 226 are parts of 209; 211, 212, 213 and 217 are parts of 210; 214-216 are parts of 213; 227-229 are parts of 226. Empty for line 1 (total PCE) and line 209 (recreation services, itself part of household services). Parts can differ from their parent by a million or so because BEA rounds each line separately."
+          },
+          {
+            "name": "series_code",
+            "type": "string",
+            "description": "BEA NIPA series code for the line, current dollars (for example DGAMRC for gambling). The same code appears in other BEA tables and, with suffix 1A027NBEA, in FRED."
+          },
+          {
+            "name": "million_usd",
+            "type": "integer",
+            "description": "Personal consumption expenditures in millions of current (nominal) US dollars, not adjusted for inflation, as published by BEA. Gambling lines are net of winnings: wagers minus prizes paid out."
+          }
         ],
-        "primaryKey": ["year", "line"]
+        "primaryKey": [
+          "year",
+          "line"
+        ]
       }
     }
   ],
   "views": [
     {
-      "name": "gambling-vs-admissions-chart",
-      "title": "US spending on gambling (net of winnings) and on admissions to movies, live shows and spectator sports, 1959-2025 (millions of current dollars)",
-      "resources": ["spending"],
-      "specType": "vega-lite",
+      "name": "gambling-vs-tickets",
+      "title": "Gambling against entertainment tickets since 1959",
+      "description": "What Americans spend on gambling after winnings, against tickets to films, live shows and sports, in current dollars. Gambling overtook tickets in 1980. By 2025 it was $214 billion against $113 billion, almost twice as much. The 2020 dip in tickets is the pandemic.",
+      "resourceName": "gambling-vs-tickets",
+      "specType": "plot",
       "spec": {
-        "width": "container",
-        "height": 340,
-        "transform": [
-          { "filter": { "field": "line", "oneOf": [226, 213] } },
-          { "filter": "datum.year >= 1959" }
-        ],
-        "mark": { "type": "line", "point": { "size": 12 } },
-        "encoding": {
-          "x": { "field": "year", "type": "quantitative", "axis": { "format": "d", "title": "Year" } },
-          "y": { "field": "million_usd", "type": "quantitative", "axis": { "title": "Millions of current US dollars" } },
-          "color": { "field": "category", "type": "nominal", "title": "Category" },
-          "tooltip": [
-            { "field": "year", "type": "quantitative", "format": "d" },
-            { "field": "category", "type": "nominal" },
-            { "field": "million_usd", "type": "quantitative", "format": "," }
+        "height": 380,
+        "marginLeft": 48,
+        "x": {
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Spending, $ billion"
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "year": 1980
+              }
+            ],
+            "x": "year",
+            "stroke": "#9ca3af",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "gambling_billions",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "gambling_billions",
+            "stroke": "#111827",
+            "sort": "year"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "tickets_billions",
+            "stroke": "#8b929d",
+            "sort": "year"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2016,
+                "v": 232,
+                "label": "Gambling: $214bn in 2025"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "stroke": "#111827",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2016,
+                "v": 70,
+                "label": "Tickets: $113bn"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "stroke": "#8b929d",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1980,
+                "v": 120,
+                "label": "1980: gambling pulls ahead"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "stroke": "#6b7280",
+            "tip": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "gambling-share",
+      "title": "Gambling's share of US consumer spending",
+      "description": "Gambling as a share of everything Americans spend, after winnings are paid back. It rose from 0.2% in 1959 to a peak of 1.1% in 2006, fell after the financial crisis and the pandemic, and was back to 1% in 2025.",
+      "resourceName": "gambling-vs-tickets",
+      "specType": "plot",
+      "spec": {
+        "height": 320,
+        "marginLeft": 48,
+        "x": {
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Share of consumer spending, %",
+          "domain": [
+            0,
+            1.3
           ]
-        }
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "gambling_share_pct",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "gambling_share_pct",
+            "stroke": "#111827",
+            "sort": "year"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2006,
+                "v": 1.2,
+                "label": "2006 peak: 1.1%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "stroke": "#111827",
+            "tip": false
+          }
+        ]
       }
     }
+  ],
+  "keywords": [
+    "gambling spending",
+    "US consumer spending",
+    "entertainment spending",
+    "casino spending",
+    "lottery spending",
+    "personal consumption expenditures",
+    "BEA"
   ]
 }

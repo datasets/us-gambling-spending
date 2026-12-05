@@ -106,3 +106,15 @@ const q = (s) => (/[",]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s);
 const lines = rows.map((r) => [r.year, r.line, q(r.category), r.parent ?? "", r.code, r.v].join(","));
 writeFileSync("data/us-gambling-spending.csv", [header, ...lines].join("\n") + "\n");
 console.log(`wrote data/us-gambling-spending.csv: ${rows.length} rows, ${series.length} lines, ${Math.min(...rows.map((r) => r.year))}-${maxYear}; max parts-vs-total gap ${maxGap}`);
+
+// Chart table: gambling against spectator admissions (line 213: movies, live entertainment, spectator sports), in
+// billions, with gambling's share of all consumer spending (line 1). 1959 on, when line 213 starts.
+const chart = [];
+for (let y = 1959; y <= maxYear; y++) {
+  const g = get(y, 226), a = get(y, 213), t = get(y, 1);
+  if ([g, a, t].some((v) => v === undefined)) throw new Error(`${y}: missing line for chart table`);
+  chart.push([y, (g / 1000).toFixed(2), (a / 1000).toFixed(2), ((100 * g) / t).toFixed(3)].join(","));
+}
+writeFileSync("data/gambling-vs-tickets.csv",
+  ["year,gambling_billions,tickets_billions,gambling_share_pct", ...chart].join("\n") + "\n");
+console.log(`wrote data/gambling-vs-tickets.csv: ${chart.length} rows`);
