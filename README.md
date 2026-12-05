@@ -60,6 +60,8 @@ The figures are personal consumption expenditures in millions of current (nomina
 
 Licence: public domain (US-PD). BEA says: "Unless stated otherwise, the information posted on the BEA web site is in the public domain and may be used or reproduced without specific permission. A citation such as "Source: U.S. Bureau of Economic Analysis" would be appreciated." (https://www.bea.gov/help/faq/145). Source: U.S. Bureau of Economic Analysis.
 
+Related: [US Consumer Spending by Category](https://datahub.io/core/us-consumer-spending) has every line of the same BEA table (about 400 categories, annual and monthly), so gambling can be compared with anything else Americans buy.
+
 ## Upkeep
 
 This is a frozen snapshot taken on 2026-11-28 (BEA release of 25 November 2026). `scripts/fetch.mjs` downloads the BEA flat files into `archive/` and `scripts/build.mjs` rebuilds the CSV from them.
