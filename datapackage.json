@@ -176,9 +176,9 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2016,
-                "v": 70,
-                "label": "Tickets: $113bn"
+                "year": 2013,
+                "v": 38,
+                "label": "Tickets: $113bn in 2025"
               }
             ],
             "x": "year",
