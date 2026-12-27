@@ -1,4 +1,4 @@
-Americans spent $214 billion on gambling in 2025, after their winnings were paid back: almost twice the $112 billion they spent on tickets to films, concerts, theatre and sports. In 1959 it was the other way round.
+Americans spent $214 billion on legal gambling in 2025, after their winnings were paid back: almost twice the $112 billion they spent on tickets to films, concerts, theatre and sports. In 1959 it was the other way round.
 
 This dataset gives what Americans spend each year on gambling (casinos, lotteries and betting on horse races) and on entertainment (cinema, live shows, spectator sports, museums, amusement parks and clubs), with total consumer spending for scale. The figures come from the US Bureau of Economic Analysis (BEA): gambling since 1929, the other categories since 1959.
 
@@ -49,6 +49,7 @@ The figures are personal consumption expenditures in millions of current (nomina
 ## Caveats
 
 - **Net of winnings.** The gambling lines count the service consumers pay for: amounts wagered minus prizes and winnings paid out. They are not the total amount bet. Admissions are what consumers pay to get in.
+- **Legal gambling only.** BEA [leaves illegal gambling out](https://apps.bea.gov/scb/issues/2021/02-february/0221-illegal-activity.htm) of these figures. Betting that was illegal in earlier decades is missing from them, so part of the growth since 1959 reflects gambling becoming legal.
 - **No separate sports betting line.** The table splits gambling only into casino gambling, lotteries and pari-mutuel net receipts.
 - **Rounding.** BEA rounds each line separately, so parts can differ from their total by a million dollars or so.
 - **Revisions.** BEA revises these estimates in its annual updates and comprehensive revisions. This snapshot is the vintage published on 25 November 2026 (with the GDP second estimate for the third quarter of 2026); later releases can change any year.
